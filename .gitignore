@@ -1,0 +1,13 @@
+# 游戏数据 & 衍生数据：一律不进仓库（版权原因，且体积大）
+rance7.jam
+rance7.cfg.jam
+*.ain
+*.ain.bak
+*.ald
+*.exe
+
+# 本地产物
+last_build.sha256
+_verify.jam
+__pycache__/
+*.pyc

@@ -1,0 +1,29 @@
+{
+  "name": "Rance7 global item effects mod (global-items)",
+  "supported_bases": [
+    {
+      "label": "旧汉化版（2026-12 之前）",
+      "file": "rance7.ain",
+      "bytes": 8634981,
+      "sha256": "E52E8905B324CBE03E3175107F6F6BED95009761F43A94645BC792677BE963E5"
+    },
+    {
+      "label": "Steam 更新版（2026-12-17 之后）",
+      "file": "rance7.ain",
+      "bytes": 7486780,
+      "sha256": "5BD5F175B3C6BB9B06AC7833143107E311F5ABC11BC7254185563E597F4C8DC6"
+    }
+  ],
+  "verified_outputs": {
+    "old": {"bytes": 8637161, "sha256": "C1DDFCAB9B8A0A114F8528BA0F3B78A128C66A39E41C4CD641F4914017DA84FF"},
+    "new": {"bytes": 7488960, "sha256": "AA9DF2C95195DC5B2A989F895E5D2997112CA12639D546AEDD3E3780AFB78BC1"}
+  },
+  "tooling": {
+    "python": ">=3.8",
+    "alice_tools": "0.13.0 (alice.exe, 不随仓库分发)",
+    "encoding": "jam 用 UTF-8；dump/edit 的 --input-encoding 用 GB18030"
+  },
+  "generated": [
+    "rance7.jam", "rance7.cfg.jam", "rance7.orig.ain", "rance7.cfg.ain", "rance7.ain.bak", "last_build.sha256"
+  ]
+}
